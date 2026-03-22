@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+aiohttp
+beautifulsoup4
+playwright
+pymupdf
+groq
+pydantic
+aiosqlite
